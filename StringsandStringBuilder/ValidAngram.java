@@ -2,7 +2,7 @@ package StringsandStringBuilder;
 import java.util.*;
 
 public class ValidAngram {
-    public boolean isAnagram(String s, String t) {
+    public boolean isAnagram(String s,String t) {
         if(s.length()!=t.length()){
             return false;
         }
