@@ -2,10 +2,12 @@ package StringsandStringBuilder;
 import java.util.*;
 
 public class ValidAngram {
-    public boolean isAnagram(String s,String t) {
+    public boolean isAnagram(String s,String t)
+    {
         if(s.length()!=t.length()){
             return false;
         }
+        
         HashMap<Character,Integer> hs1=new HashMap<>();
         HashMap<Character,Integer> hs2=new HashMap<>();
         for(int i=0;i<s.length();i++){
