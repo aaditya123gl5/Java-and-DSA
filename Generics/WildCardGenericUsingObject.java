@@ -23,11 +23,9 @@ public class WildCardGenericUsingObject {
     static void fun(List<?> values) {
 
         for(Object obj: values) {
-
-         //System.out.println(obj.getClass().getName());//class name with Package
+          //System.out.println(obj.getClass().getName());//class name with Package
           System.out.println(obj.getClass().getSimpleName());//Only class name
-
-    }
+}
 
     }
 
