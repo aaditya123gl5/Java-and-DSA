@@ -32,7 +32,6 @@ public class WildCardGenericUsingObject {
     }
 
 }
-
 class Animal3 {
     void eat() {
         System.out.println("Animal Eating");
