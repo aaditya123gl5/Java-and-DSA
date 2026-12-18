@@ -7,9 +7,9 @@ public class PairExistInArray
         int i = 0;
         int j = N - 1;
         while (i < j) {
-            if (A[i] + A[j] == X)
+            if (A[i]+A[j]==X)
                 return true;
-            else if (A[i] + A[j] < X)
+            else if (A[i]+A[j]<X)
                 i++;
             else
                 j--;
