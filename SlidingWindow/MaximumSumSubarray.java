@@ -27,7 +27,6 @@ public class MaximumSumSubarray {
             int next=arr[i+k-1];
             locSum=locSum+next-prev;
             globSum=Math.max(locSum,globSum);
-
         }
         return globSum;
     }
